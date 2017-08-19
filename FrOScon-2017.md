@@ -4,10 +4,11 @@
 
 Jan Gregor Emge-Triebel
 
- - [Async Processing](http://jangregor.gitlab.io/async-processing-slides/)
+ - [Slides](http://jangregor.gitlab.io/async-processing-slides/)
 
 
 ## Putting V8 into PHP for fun and profit ##
 
 Stefan Siegl / @stesie23
 Mayflower GmbH
+ - [Slides](https://stesie.github.io/v8js-talk-en/)

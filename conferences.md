@@ -1,5 +1,6 @@
 # FrOScon 2017 #
 
-## Slides ##
+## PHP Track ##
 
-- [Async Processing](http://jangregor.gitlab.io/async-processing-slides/)
+- Asynchronous Request Processing
+  - [Async Processing](http://jangregor.gitlab.io/async-processing-slides/)

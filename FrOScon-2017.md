@@ -14,7 +14,9 @@ Jan Gregor Emge-Triebel
 ### Putting V8 into PHP for fun and profit ###
 
 Stefan Siegl / @stesie23
+
 Mayflower GmbH
+
  - [Slides](https://stesie.github.io/v8js-talk-en/)
 
 
@@ -23,5 +25,7 @@ Mayflower GmbH
 ### Überwache deine Services ###
 
 Philipp Krenn / @xeraa
+
 elastic
+
  - [Slides](https://)

@@ -30,3 +30,14 @@ elastic
 
  - https://github.com/xeraa/microservice-monitoring
  - [Slides](https://)
+
+
+## Development ##
+
+### Nicht alltägliche Git-Funktionen ###
+
+Sujeevan Vijayakumaran
+
+ - https://svij.org/blog/category/git/
+
+ 

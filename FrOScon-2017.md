@@ -19,6 +19,11 @@ Mayflower GmbH
 
  - [Slides](https://stesie.github.io/v8js-talk-en/)
 
+### Extending PHPUnit ###
+Sebastian Bergmann 
+
+- [Slides](https://)
+
 
 ## Monitoring Track ##
 

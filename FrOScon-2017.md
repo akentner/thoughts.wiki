@@ -10,7 +10,6 @@ Jan Gregor Emge-Triebel
 
  - [Slides](http://jangregor.gitlab.io/async-processing-slides/)
 
-
 ### Putting V8 into PHP for fun and profit ###
 
 Stefan Siegl / @stesie23
@@ -24,6 +23,12 @@ Sebastian Bergmann
 
 - [Slides](https://)
 
+### Alexa Voice Skill running on Symfony ###
+
+Jan Gregor Emge-Triebel
+
+ - [Slides](http://jangregor.gitlab.io/alexa-symfony-slides/)
+ - https://gitlab.com/JanGregor/dice-roller/tree/master/app
 
 ## Monitoring Track ##
 
